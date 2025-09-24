@@ -1,0 +1,5 @@
+{
+  "name": "El Dogo Veterinaria",
+  "description": "A web application for managing clients and pets for the 'El Dogo' veterinary clinic, featuring client registration, pet management, and ownership tracking.",
+  "requestFramePermissions": []
+}
